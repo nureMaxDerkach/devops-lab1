@@ -1,0 +1,6 @@
+{
+  "app": "temp-converter",
+  "version": "1.0.0",
+  "logging": true,
+  "env": "development"
+}
